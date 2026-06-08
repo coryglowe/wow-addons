@@ -1,0 +1,18 @@
+## Interface: 120005
+## Title: Prescience Timer
+## Notes: Prescience buff tracker for Augmentation Evoker
+## Author: Cory (based on PreSwolence by Swole)
+## Version: 1.2.5
+## IconTexture: Interface\AddOns\PrescienceTimer\icon_64
+## SavedVariablesPerCharacter: PrescienceTimerDB, PTMinimapIconDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Core.lua
+Frames.lua
+BuffTracker.lua
+Settings.lua
+Config.lua

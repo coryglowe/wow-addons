@@ -1,0 +1,32 @@
+## Interface: 120005
+## Title: MythicFriendRater
+## Notes: Track, rate, and manage players across M+, dungeons, raids, arenas, and battlegrounds.
+## Author: Cory
+## Version: 1.2.5
+## SavedVariables: MythicFriendRaterDB, MFRMinimapIconDB
+## OptionalDeps: RaiderIO
+## IconTexture: Interface\AddOns\MythicFriendRater\icon
+## X-Category: Dungeon, PvP, Raid
+## X-License: All Rights Reserved
+## X-Website: https://www.curseforge.com/wow/addons/mythicfriendrater
+## X-Curse-Project-ID: 
+## X-Wago-ID: 
+
+# Libraries
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+# Addon
+Core.lua
+Database.lua
+StarWidget.lua
+RatingDialog.lua
+MainFrame.lua
+LFGIntegration.lua
+UnitMenus.lua
+ExportImport.lua
+Settings.lua
+Events.lua
+GroupCheck.lua

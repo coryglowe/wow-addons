@@ -1,0 +1,18 @@
+## Interface: 120005
+## Title: GearSim
+## Notes: In-game gear scoring and comparison based on equipped gear and stat weights
+## Author: Cory
+## Version: 0.9.2
+## IconTexture: Interface\AddOns\GearSim\GearSim_Icon
+## SavedVariables: GearSimDB
+
+SpecData.lua
+DiminishingReturns.lua
+SimEngine.lua
+RotationData.lua
+RotationSim.lua
+GearCompare.lua
+StatWeights.lua
+UI.lua
+CharacterPanel.lua
+Core.lua
